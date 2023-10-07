@@ -13,4 +13,4 @@ When running ABS-Fractal-Explorer via the terminal, FracExp files can be passed 
 
 ***
 See Also:
-* [FracExpKB]() files
+* [FracExpKB](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls#fracexpkb-files) files
