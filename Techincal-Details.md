@@ -1,5 +1,5 @@
 This page covers the technical details and limits of ABS-Fractal-Explorer.
-# Maximum Zoom:
+# Maximum Zoom
 Unfortunately, computers do not have infinite precision, and will eventually run out of decimal places when zooming in. There is a tradeoff to be made between speed and precision:
 * Greater precision will allow one to zoom further at the expense of rendering speed.
 * Lower precision will allow one to render faster and with higher quality at the cost of being limited in how far one can zoom in.
