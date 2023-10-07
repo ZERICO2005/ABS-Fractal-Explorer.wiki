@@ -8,7 +8,7 @@ A Fractal Family refers to Fractals with the exact same ABS functions but differ
 * Quartics have 7 signage flips forming a family of 128.
 * Quintics have 8 possible signage flips, forming a family size of 256.
 
-## Quadratic ABS Fractals:
+## Quadratic ABS Fractals
 Because there is only 256 Quadratic Fractals, they have been much easier to study and observe for patterns.
 
 Each Quadratic Fractal family has a size of 8, and the family can either be asymmetrical or symmetrical. Asymmetrical families have 2 unique Fractals, each with 4 rotated duplicates included inside the family. Symmetrical families have 4 unique Fractals, the mirrored duplicate of each is also included within the family.
