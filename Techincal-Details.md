@@ -22,6 +22,7 @@ You can see a demonstration of how the aspect ratio calculation works when viewi
 ## Scratch
 I created my first fractal on May 21st 2021 in Scratch. I later developed the Scratch project into a [Mandelbrot Fractal Explorer](
 https://scratch.mit.edu/projects/527482985/). It has 10 different fractals to explore. Scratch however is not the fastest for rendering Fractals, there was a reason I included a digit for hours in the timer.
+
 ![Scratch Demo](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/2983ba70-01ec-462d-9cee-567d0299e0d7)
 
 ## JavaScript
@@ -42,4 +43,5 @@ I gave up with linking libraries and headers in C++ so I did the text overlays i
 I wanted to make a proper Fractal Exploration application that anyone could download. So I coded up a CPU renderer recycling the Engine used for [Super Sweeper 0.77.0 Windows Edition](https://youtu.be/coVxjzWJ1ko?si=MArTX-gWdpxD6K5a), which already had SDL2 setup to display a byte array image. I then wanted more speed so I looked back into GPU rendering where I learned about OpenCL. OpenCL was straightforward and easy compared to OpenGL. Because of GPU acceleration, ABS-Fractal-Explorer runs great even on my decade old laptop with its Intel HD 4000.
 
 I mainly coded in features without thinking about how everything would connect together. So now I have to refactor a bunch of things. The diagram below is from August 27th 2023 when I was coding ABS-Fractal-Explorer version 1.0.4. Based on version 1.0.8, version 1.1.0 will probably release with a similar structure.
+
 ![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f6290c6e-add9-44c3-9e1e-082b79bd4d53)
