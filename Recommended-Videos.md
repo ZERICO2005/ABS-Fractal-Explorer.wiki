@@ -1,0 +1,7 @@
+This page contains a list of [Fractal videos](https://youtube.com/playlist?list=PLBr-rRwxosMaBOJQZGlthCWzQAiUjzKnF&si=hi1SBy-UtwZxLlB2) made by [zerico2005](https://youtube.com/@ZERICO2005?si=aIQoMJeW6C0FlsA-)
+* [75 Mandelbrot Variants](https://youtu.be/HeUpSzC1vzU?si=9Bq7lSvvK7BFDrBr)
+* [330 Cubic Fractals](https://youtu.be/NDi_4DVy8-E?si=hxtB2bwAqwMlTng7) or the [Super Sonic Edition](https://youtu.be/QmzAZqepxns?si=y4iUXJLJzzMVnRrl)
+* [5265 Quartic Fractals](https://youtu.be/pGSlsJEHIpA?si=WxBKPPUpqFlS1mcX)
+* [Four Fractals in One](https://youtu.be/WQQzid0Exks?si=u3Z_jsKXr7DtsX5L)
+* [ABS-Fractal-Explorer v1.0.1 devlog](https://youtu.be/KEQjd0TcA6g?si=hM1-AYpAbcy00lAh)
+* [Fractal Render Gallery](https://youtu.be/8hR9CNTdLTc?si=IbZubev63Hyj27FU) with some of the Fractals being rendered inside of [ABS-Fractal-Explorer](https://youtu.be/8hR9CNTdLTc?si=BZ0lWHq9eoTiawZ2&t=224)
