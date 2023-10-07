@@ -57,3 +57,8 @@ Here is a list of functions you can [bind a key](https://github.com/ZERICO2005/A
 * fp64CpuMultiThreadRendering
 * fp80CpuMultiThreadRendering
 * fp128CpuMultiThreadRendering
+
+***
+
+See Also:
+* [Key‐binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
