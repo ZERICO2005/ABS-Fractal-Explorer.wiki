@@ -38,7 +38,7 @@ In ABS-Fractal-Explorer v1.1.0 onwards, one can edit the Key-binds in settings p
 
 To set a key-bind, select a function from the drop-down menu, then click on a key on the keyboard that you want to want to bind the function to. Afterwards you can press the `Bind function to key` button to update the key-bind.
 
-Please be aware that each function can only be bound to a **single** key, and that each key can only be bound to a **single** function.
+A list of every function you can bind a key to can be found [here](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List). Please be aware that each function can only be bound to a **single** key, and that each key can only be bound to a **single** function.
 
 ![Keybind editor](https://img.itch.zone/aW1nLzEzMzcxNzA5LnBuZw==/original/tLK4qy.png)
 
