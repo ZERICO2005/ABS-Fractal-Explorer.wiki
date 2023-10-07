@@ -1,4 +1,3 @@
-# Technical Details
 This page covers the technical details and limits of ABS-Fractal-Explorer.
 ## Maximum Zoom:
 Unfortunately, computers do not have infinite precision, and will eventually run out of decimal places when zooming in. There is a tradeoff to be made between speed and precision:
