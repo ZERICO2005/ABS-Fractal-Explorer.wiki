@@ -1,4 +1,4 @@
-Here is a list of functions you can [bind a key](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-Controls) to in ABS-Fractal-Explorer v1.0.8
+Here is a list of functions you can [bind a key](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-Controls#how-to-change-key-binds-in-abs-fractal-explorer) to in ABS-Fractal-Explorer v1.0.8
 
 # Coordinates/Iterations/Zoom:
 * incRealPos
