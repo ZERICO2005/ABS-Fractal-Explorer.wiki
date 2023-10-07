@@ -13,7 +13,7 @@ In Windows, one can associate `.FracExp` files with ABS-Fractal-Explorer by Righ
 
 When running ABS-Fractal-Explorer via the terminal, FracExp files can be passed in as additional arguments.
 
-## History:
+## History
 FracExp files used to just be a Struct binary file. At first it was just a 64bit hash to check for corruption followed by the parameters, but later it also included the ABS-Fractal-Explorer version number for future proofing. Afterwards it included a version number for the FracExp file itself, because it is possible that it may change and update at a different rate to the software itself. The first versions of the FracExp file were used between versions <Needs conformation> 1.0.3 - 1.0.5 before major changes to ABS-Fractal-Explorer broke their functionality.
 
 The hashing function was _"extremely sophisticated"_ by preforming a few rounds of an algorithm similar to `hash += number; hash ^= number; hash = CircularShift(hash,5);`.
