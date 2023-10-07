@@ -57,3 +57,5 @@ It is currently not possible to bind keys that are not shown on the Keyboard Gra
 Exporting/saving key-binds is currently not possible. It will be added in a future release of ABS-Fractal-Explorer however. An additional thing to be aware of is that some devices don't have the number pad, or some of the other keys from the ANSI QWERTY Keyboard Layout.
 ### Can I bind the power button to a function?
 Not yet...
+
+
