@@ -7,8 +7,8 @@ You can download ABS-Fractal-Explorer v1.0.2 from [Itch.io](https://zerico2005.i
 The source code is not currently available, but will probably be under an MIT license when ABS-Fractal-Explorer v1.1.0 releases.
 
 See Also:
-* Devlog for [ABS-Fractal-Explorer v1.0.1](https://youtu.be/KEQjd0TcA6g?si=vIbCtu-4Sn17wxu0) on YouTube
-* Fractals generated using in-development versions of [ABS-Fractal-Explorer](https://youtu.be/8hR9CNTdLTc?si=Pyn7BoxpSzC5rBDm&t=224)
+* Dev-log for [ABS-Fractal-Explorer v1.0.1](https://youtu.be/KEQjd0TcA6g?si=vIbCtu-4Sn17wxu0) on YouTube
+* [Fractal Videos](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Recommended-Videos)
 * About [FracExp Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files)
 * Learn about [ABS-Fractals](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Fractal-Information)
-* 75 Mandelbrot Variants [Conversion Table](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/75-Mandelbrot-Variants-Conversion-Table)
+* [Key-binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
