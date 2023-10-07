@@ -6,6 +6,8 @@ You can download ABS-Fractal-Explorer v1.0.2 from [Itch.io](https://zerico2005.i
 
 The source code is not currently available, but will probably be under an MIT license when ABS-Fractal-Explorer v1.1.0 releases.
 
+***
+
 See Also:
 * Dev-log for [ABS-Fractal-Explorer v1.0.1](https://youtu.be/KEQjd0TcA6g?si=vIbCtu-4Sn17wxu0) on YouTube
 * [Fractal Videos](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Recommended-Videos)
