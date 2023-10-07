@@ -41,6 +41,7 @@ To set a key-bind, select a function from the drop-down menu, then click on a ke
 A list of every function you can bind a key to can be found [here](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List). Please be aware that each function can only be bound to a **single** key, and that each key can only be bound to a **single** function.
 
 ![Key-bind editor](https://img.itch.zone/aW1nLzEzMzcxNzA5LnBuZw==/original/tLK4qy.png)
+
 # FracExpKB Files
 `.FracExpKB` files are used to share/transfer custom key-binds between different computers or other users. They can be exported from the settings panel.
 
