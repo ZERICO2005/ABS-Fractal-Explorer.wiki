@@ -1,5 +1,5 @@
 This page covers what the default Key-binds are in ABS-Fractal-Explorer, along with how to set custom Key-binds in ABS-Fractal Explorer.
-# Default Key-binds/Controls:
+# Default Key-binds and Controls:
 	Primary:
 		WASD: Panning/Moving
 		E/Q: Zooming In/Out
