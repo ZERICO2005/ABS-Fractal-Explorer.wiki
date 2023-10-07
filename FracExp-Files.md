@@ -6,6 +6,8 @@ FracExp files are used to share Fractals with others. With the default key-binds
 
 The files can store additional data such as the file creation time, and the authors name (The user must opt in for the authors information to be stored in the FracExp file). FracExp files are additionally capable of storing multiple Fractals, storing user-defined Fractal names and descriptions, and preforming file integrity checks.
 
+It is not recommended to manually edit a raw FracExp file unless you know what you are doing.
+
 # Opening FracExp Files
 In Windows, one can associate `.FracExp` files with ABS-Fractal-Explorer by Right-Clicking on the file, then selecting `Open with -> Choose another app -> More apps -> Look for another app on this PC`, then after locating the `.exe` for ABS-Fractal-Explorer, one can select `Always use this app to open .FracExp files`. Afterwards clicking on a `.FracExp` file should automatically open it in ABS-Fractal-Explorer
 
