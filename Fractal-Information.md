@@ -17,7 +17,7 @@ The Quadratic Fractals contain 42 asymmetrical, and 36 symmetrical Fractals. Doi
 This anomaly arises because `(zr * zr + zi * zi)` will always be positive, and adding an ABS function outside won't change anything. The unnecessary ABS therefore doubles the times that 6 different Fractals appear.
 
 See also:
-* [75 Mandelbrot Variants](https://youtu.be/HeUpSzC1vzU)
+* [75 Mandelbrot Variants](https://youtu.be/HeUpSzC1vzU) Video
 * 75 Mandelbrot Variants [Conversion Table](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/75-Mandelbrot-Variants-Conversion-Table)
 
 ## Spotting Fractals within Fractals
