@@ -61,4 +61,5 @@ Here is a list of functions you can [bind a key](https://github.com/ZERICO2005/A
 ***
 
 See Also:
+* [SDL2 Scancodes](https://wiki.libsdl.org/SDL2/SDL_Scancode)
 * [Key‐binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
