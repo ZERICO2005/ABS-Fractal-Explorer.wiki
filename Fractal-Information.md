@@ -13,7 +13,7 @@ Because there is only 256 Quadratic Fractals, they have been much easier to stud
 
 Each Quadratic Fractal family has a size of 8, and the family can either be asymmetrical or symmetrical. Asymmetrical families have 2 unique Fractals, each with 4 rotated duplicates included inside the family. Symmetrical families have 4 unique Fractals, the mirrored duplicate of each is also included within the family.
 
-The Quadratic Fractals contain 42 asymmetrical, and 36 symmetrical Fractals. Doing the math `(42Asym * 4 + 36Sym * 2) = 240`, so are we missing 16 Fractals? An interesting quirk is that 40 asymmetrical, and 32 symmetrical Fractals have only one copy of their rotational duplicates, while 2 asymmetrical and 4 symmetrical Fractals have two copies of their rotational duplicates `(40Asym * 4 + 32Sym * 2) + (2Aym * 8 + 4Sym * 4) = 256`.
+The Quadratic Fractals contain 42 asymmetrical, and 36 symmetrical Fractals. Doing the math `(42Asym * 4 + 36Sym * 2) = 240`, so are we missing 16 Fractals? An interesting quirk is that 40 asymmetrical, and 32 symmetrical Fractals have only one copy of their rotational duplicates, while 2 asymmetrical and 4 symmetrical Fractals have two copies of their rotational duplicates `(40Asym * 4 + 32Sym * 2) + (2Asym * 8 + 4Sym * 4) = 256`.
 This anomaly arises because `(zr * zr + zi * zi)` will always be positive, and adding an ABS function outside won't change anything. The unnecessary ABS therefore doubles the times that 6 different Fractals appear.
 
 ## Spotting Fractals within Fractals
