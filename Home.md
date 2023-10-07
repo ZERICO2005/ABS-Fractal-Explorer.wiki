@@ -9,6 +9,7 @@ The source code is not currently available, but will probably be under an MIT li
 See Also:
 * Dev-log for [ABS-Fractal-Explorer v1.0.1](https://youtu.be/KEQjd0TcA6g?si=vIbCtu-4Sn17wxu0) on YouTube
 * [Fractal Videos](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Recommended-Videos)
-* About [FracExp Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files)
 * Learn about [ABS-Fractals](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Fractal-Information)
+* About [FracExp Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files)
 * [Key-binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
+* [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
