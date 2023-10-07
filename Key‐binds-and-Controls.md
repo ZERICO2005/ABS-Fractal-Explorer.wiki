@@ -54,7 +54,7 @@ Keys/Functions can't be bound to multiple Keys/Functions because of the way the 
 ### Is it possible to bind keys not shown on the Keyboard Graphic?
 It is currently not possible to bind keys that are not shown on the Keyboard Graphic. The option may be added in future versions of ABS-Fractal-Explorer.
 ### Can I export/save my Key-binds?
-Exporting/saving key-binds is currently not possible. It will be added in a future release of ABS-Fractal-Explorer however. An additional thing to be aware of is that some devices don't have the number pad, or some of the other keys from the ANSI QWERTY Keyboard Layout.
+Exporting/saving key-binds is currently not possible. It will be added in a future release of ABS-Fractal-Explorer as a FracExpKB file. An additional thing to be aware of is that some devices don't have the number pad, or some of the other keys from the ANSI QWERTY Keyboard Layout.
 ### Can I bind the power button to a function?
 Not yet...
 
