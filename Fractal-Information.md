@@ -16,6 +16,10 @@ Each Quadratic Fractal family has a size of 8, and the family can either be asym
 The Quadratic Fractals contain 42 asymmetrical, and 36 symmetrical Fractals. Doing the math `(42Asym * 4 + 36Sym * 2) = 240`, so are we missing 16 Fractals? An interesting quirk is that 40 asymmetrical, and 32 symmetrical Fractals have only one copy of their rotational duplicates, while 2 asymmetrical and 4 symmetrical Fractals have two copies of their rotational duplicates `(40Asym * 4 + 32Sym * 2) + (2Asym * 8 + 4Sym * 4) = 256`.
 This anomaly arises because `(zr * zr + zi * zi)` will always be positive, and adding an ABS function outside won't change anything. The unnecessary ABS therefore doubles the times that 6 different Fractals appear.
 
+See also:
+* [75 Mandelbrot Variants](https://youtu.be/HeUpSzC1vzU)
+* 75 Mandelbrot Variants [Conversion Table](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/75-Mandelbrot-Variants-Conversion-Table)
+
 ## Spotting Fractals within Fractals
 Some Fractals contain other Fractals inside of them. Here are some methods for spotting them:
 * Fractals can easily be found on the needle, they may even have the exact same coordinates as the Minibrots on the Mandelbrot set.
