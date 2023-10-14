@@ -40,6 +40,15 @@ I mainly coded in features without thinking about how everything would connect t
 
 ![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f6290c6e-add9-44c3-9e1e-082b79bd4d53)
 
+# Miscellaneous
+
+## Game Controller Key-binds
+
+Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
+
+![Screenshot (2064)](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c)
+
+
 ***
 
 See Also:
