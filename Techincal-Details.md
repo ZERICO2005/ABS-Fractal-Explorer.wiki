@@ -23,3 +23,4 @@ You can see a demonstration of how the aspect ratio calculation works when viewi
 
 See Also:
 * [History and Development Trivia](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/History-and-Development-Trivia)
+* [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
