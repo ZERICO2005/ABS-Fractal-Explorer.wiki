@@ -46,7 +46,7 @@ On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asy
 
 ## Game Controller Key-binds
 
-Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
+Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although, it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
 
 ![Screenshot (2064)](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c)
 
