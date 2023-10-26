@@ -81,3 +81,4 @@ If your keyboard has a power button on it, it may or may not be able to generate
 See Also:
 * [Key-bind Function List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List)
 * [SDL2 Scancodes](https://wiki.libsdl.org/SDL2/SDL_Scancode)
+* [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
