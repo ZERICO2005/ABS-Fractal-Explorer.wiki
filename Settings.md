@@ -27,3 +27,9 @@ Red is the maximum bounded distance. Blue is the minimum bounded distance. Both 
 ![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a9af19f8-8108-4525-bfb3-f718a812b7a4)
 
 Breakout Value: High value will give smoother coloring. If the Breakout Value is less than the maximum bounded distance than some parts of the fractal will be clipped.
+
+
+See Also:
+* [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
+* [Key-binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
+* [Key-bind Function List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List)
