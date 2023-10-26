@@ -40,6 +40,8 @@ I mainly coded in features without thinking about how everything would connect t
 
 ![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f6290c6e-add9-44c3-9e1e-082b79bd4d53)
 
+On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asynchronous threading in the works along with a proper GUI instead of the one that used a graphics library ported from a graphing calculator. I am working bit by bit to re-implement features using better ways and methods.
+
 # Miscellaneous
 
 ## Game Controller Key-binds
