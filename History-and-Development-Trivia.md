@@ -44,6 +44,13 @@ On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asy
 
 # Miscellaneous
 
+## The Complete Keyboard
+In version 1.0.12 (2023/10/29), the Keyboard graphic was expanded to include all 242 SDL2 Scancodes. I grabbed every Keyboard in the house (Although my brother had some resistance) and tested how many Scancodes I would get. I was surprised the AC (Application Control) keys triggered, but otherwise, most Scancodes didn't trigger, and some only worked on half of the keyboards I tested.
+
+![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/cdf223ae-decc-43ac-a234-d9c74a2da182)
+
+While I hoped for more Scancodes to trigger, most of the special keys did not trigger a Scancode. One keyboard had two different keys that sent a "Media Select" Scancode. I did notice that some function keys would briefly send Ctrl/Shift/Meta Scancodes to preform some functions such as taking screenshots. The weirdest result was my laptop where the Mic Mute button triggered the "Z" and "Minus" Scancodes oddly.
+
 ## Game Controller Key-binds
 
 Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although, it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
