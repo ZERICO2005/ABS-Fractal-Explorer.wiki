@@ -49,6 +49,24 @@ One thing to be aware of is that some devices don't have a number pad, or some o
 
 The raw FracExpKB file may be edited in a text editor, but it is not recommended.
 
+## Editing FracExpKB Files
+To edit a FracExpKB file, ensure that your text editor is set to ANSI/UTF-8 encoding (ANSI is preferred). It is RECOMMENDED that you exclusively use ASCII characters. The only part of the FracEXPKB file you SHOULD edit is underneath `Keybinds:`. FracExpKB files use Tabs to indicate scope, do NOT use Spaces for Tabs.
+
+There are two ways to format a Keybind. You can type a Function and the Keys that trigger it; or you can type a Key and the Functions it triggers. You can assign multiple Keys to a Function, and vice versa.
+```
+Keybinds:
+	incRealPos:
+		SDL_SCANCODE_D
+	SDL_SCANCODE_A:
+		decRealPos
+	takeScreenshot:
+		SDL_SCANCODE_P
+		SDL_SCANCODE_F12
+	SDL_SCANCODE_R:
+		resetCoordinates
+		resetRotation
+```
+
 # Frequently Asked Questions
 
 ## Can I bind the Mouse Buttons?
