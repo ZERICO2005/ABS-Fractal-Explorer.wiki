@@ -28,6 +28,21 @@ Red is the maximum bounded distance. Blue is the minimum bounded distance. Both 
 
 Breakout Value: High value will give smoother coloring. If the Breakout Value is less than the maximum bounded distance than some parts of the fractal will be clipped.
 
+# Export
+Exports a FracExp file
+# Import
+Imports a FracExp file
+# Screenshot
+Saves the current frame as a png image.
+# Rendering
+Change rendering methods and quality
+# Settings
+Change maximum frame-rate, and which monitor the application will open up to.
+# Key-binds
+View, change, import and export key-binds and FracExpKB files.
+# Abort
+Quits current rendering job
+
 
 See Also:
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
