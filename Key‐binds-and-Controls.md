@@ -52,7 +52,7 @@ The raw FracExpKB file may be edited in a text editor, but it is not recommended
 ## Editing FracExpKB Files
 To edit a FracExpKB file, ensure that your text editor is set to ANSI/UTF-8 encoding (ANSI is preferred). It is RECOMMENDED that you exclusively use ASCII characters. The only part of the FracEXPKB file you SHOULD edit is underneath `Keybinds:`. FracExpKB files use Tabs to indicate scope, do NOT use Spaces for Tabs.
 
-There are two ways to format a Keybind. You can type a Function and the Keys that trigger it; or you can type a Key and the Functions it triggers. You can assign multiple Keys to a Function, and vice versa.
+There are two ways to format a Key-bind. You can type a Function and the Keys that trigger it; or you can type a Key and the Functions it triggers. You can assign multiple Keys to a Function, and vice versa.
 ```
 Keybinds:
 	incRealPos:
@@ -66,6 +66,10 @@ Keybinds:
 		resetCoordinates
 		resetRotation
 ```
+Key-binds can be ignored in a few ways:
+* Setting a Function to `NONE`
+* Setting a Key to `SDL_SCANCODE_UNKNOWN`
+* Using `#` at the start of a line to comment/ignore the line
 
 # Frequently Asked Questions
 
