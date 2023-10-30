@@ -47,7 +47,7 @@ A list of every function you can bind a key to can be found [here](https://githu
 
 One thing to be aware of is that some devices don't have a number pad, or some of the other keys from the ANSI QWERTY Keyboard Layout. The settings panel will also state how compatible your key-binds are.
 
-The raw FracExpKB file may be edited in a text editor, but it is not recommended. Editing FracExpKB files can allow for one to add SDL_Scancodes not available through the keyboard graphic.
+The raw FracExpKB file may be edited in a text editor, but it is not recommended.
 
 # Frequently Asked Questions
 
