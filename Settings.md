@@ -41,7 +41,7 @@ Change maximum frame-rate, and which monitor the application will open up to.
 # Key-binds
 View, change, import and export key-binds and FracExpKB files.
 # Abort
-Quits current rendering job
+Quits current rendering job.
 
 
 See Also:
