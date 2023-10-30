@@ -54,14 +54,11 @@ The raw FracExpKB file may be edited in a text editor, but it is not recommended
 ## Can I bind the Mouse Buttons?
 The mouse buttons are not currently able to be bound to functions.
 
-## Why can't I bind a Function/Key to multiple Keys/Functions?
-Keys/Functions can't be bound to multiple Keys/Functions because of the way the key-binding feature were implemented. The functionality may be added in a future update.
+## Can I bind a Function/Key to multiple Keys/Functions?
+Keys/Functions can be bound to multiple functions. Just make sure that you do not create conflicting Key-binds (For example, binding move-left and move-right to the same key).
 
 ## Can I export/save my key-binds?
 Exporting/saving key-binds is currently not possible. It will be added in a future release of ABS-Fractal-Explorer with FracExpKB files.
-
-## Is it possible to bind keys not shown on the Keyboard Graphic?
-It is currently not possible to bind keys that are not shown on the Keyboard Graphic within ABS-Fractal-Explorer itself. They can be added by manually editing a FracExpKB file.
 
 ## Can I bind the FN key?
 Unfortunately, the FN key does not register as a Keyboard Scan-code, it is handled internally by the keyboard so it can't be detected by the operating system.
@@ -72,9 +69,9 @@ The Print-Screen/System-Request key are likely improperly implemented in the cod
 The keys won't register under _SDL_SCANCODE_PRINTSCREEN_ or _SDL_SCANCODE_SYSREQ_, and it is possible that the issue could be fixed by switching to using _SDL_Keycodes_ in a future version.
 
 ## Can I bind the power button to a function?
-**_YES_**
+**_YES_\***
 
-If your keyboard has a power button on it, it may or may not be able to generate a SDL_SCANCODE_POWER scancode. 
+If your keyboard has a power button on it, it may or may not be able to generate a SDL_SCANCODE_POWER Scancode.
 
 ***
 
