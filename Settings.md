@@ -38,6 +38,11 @@ Saves the current frame as a png image.
 Change rendering methods and quality
 # Settings
 Change maximum frame-rate, and which monitor the application will open up to.
+
+The maximum frame-rate can be based off the current monitor, the monitor with the highest/lowest refresh rate, or be set to a constant value. A slider is present to multiply/divide the frame-rate by an integer amount.
+
+The application can be set to open to the first/last monitor, a specific monitor, the monitor on the left/right/top/bottom, the monitor on the corners, or the monitor with the highest/lowest resolution/frame-rate.
+
 # Key-binds
 View, change, import and export key-binds and FracExpKB files.
 # Abort
