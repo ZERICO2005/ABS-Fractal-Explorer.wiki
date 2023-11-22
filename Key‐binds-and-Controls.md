@@ -32,18 +32,20 @@ This page covers the default key-binds are in ABS-Fractal-Explorer, how to setup
 		B: fp80 CPU Rendering (Max Zoom: ~10.0^17.7)
 
 # How to change Key-binds in ABS-Fractal-Explorer
-Please be aware that custom key-binds are currently **not** available in public releases of ABS-Fractal-Explorer
+*Please be aware that custom key-binds are only available in developer builds of ABS-Fractal-Explorer starting from version 1.0.16.*
 
-In ABS-Fractal-Explorer v1.1.0 onwards, one can edit the key-binds in settings panel. The keys are color coded based on the function they preform.
+In ABS-Fractal-Explorer v1.1.0 onwards, one can edit the key-binds in key-bind menu. The keys are color coded based on the function they preform.
 
 To set a key-bind, select a function from the drop-down menu, then click on a key on the keyboard that you want to want to bind the function to. Afterwards you can press the `Bind function to key` button to update the key-bind.
 
-A list of every function you can bind a key to can be found [here](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List). Please be aware that each function can only be bound to a **single** key, and that each key can only be bound to a **single** function.
+You can save/export the key-binds as a `.FracExpKB` file so they can be used on another computer.
+
+A list of every function you can bind a key to can be found [here](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List).
 
 ![Key-bind editor](https://img.itch.zone/aW1nLzEzMzcxNzA5LnBuZw==/original/tLK4qy.png)
 
 # FracExpKB Files
-`.FracExpKB` files are used to share/transfer custom key-binds between different computers or other users. They can be exported from the settings panel.
+`.FracExpKB` files are used to share/transfer custom key-binds between different computers or other users. They can be exported from the settings panel. `.FracExpKB` files are also stored inside of the users configuration/settings file.
 
 One thing to be aware of is that some devices don't have a number pad, or some of the other keys from the ANSI QWERTY Keyboard Layout. The settings panel will also state how compatible your key-binds are.
 
@@ -87,7 +89,7 @@ The mouse buttons are not currently able to be bound to functions.
 Keys/Functions can be bound to multiple functions. Just make sure that you do not create conflicting Key-binds (For example, binding move-left and move-right to the same key).
 
 ## Can I export/save my key-binds?
-Exporting/saving key-binds is currently not possible. It will be added in a future release of ABS-Fractal-Explorer with FracExpKB files.
+Exporting/saving key-binds can be done through the Key-binds menu.
 
 ## Can I bind the FN key?
 Unfortunately, the FN key does not register as a Keyboard Scan-code, it is handled internally by the keyboard so it can't be detected by the operating system.
