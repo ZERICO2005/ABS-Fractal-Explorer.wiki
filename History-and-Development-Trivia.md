@@ -35,10 +35,18 @@ In the transition from version 1.0.8 to version 1.0.9 (2023/10/06), FracExp file
 
 FracExpKB files follow a similar structure and format to FracExp files with some slight changes.
 
-## Version 1.1.0 Code Map
+## Version 1.0.4 Code Map
 I mainly coded in features without thinking about how everything would connect together. So now I have to refactor a bunch of things. The diagram below is from August 27th 2023 when I was coding ABS-Fractal-Explorer version 1.0.4. Based on version 1.0.8, version 1.1.0 will probably release with a similar structure. Current goals for version 1.0.9 are to get asynchronous threads (So I/O and rendering can happen independently), and to properly integrate Dear ImGUI into the UI instead of having it in a separate window.
 
 ![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f6290c6e-add9-44c3-9e1e-082b79bd4d53)
+
+## Version 1.0.31 Code Map
+
+Here is roughly how the code works in Version 1.0.31, it's not at all like 1.0.4 because of all the rewritten code. Currently, render.cpp is the longest file at 2607 lines, which is because it contains lots of functions and code that should probably be put into separate files. Some of the functions in render.cpp handle the GUI (Dear ImGui), fractal parameters, monitor/display list, and a few other things not directly related to the original purpose of displaying a uint8_t* onto a window.
+
+render.cpp is almost as long as the 2772 line 99KB main.c file from Super-Sweeper 0.58 (2022/12/31) before I started using header files.
+
+![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/9b3d5fce-8153-43ff-a80b-726f32a3887f)
 
 On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asynchronous threading in the works along with a proper GUI instead of the one that used a graphics library ported from a graphing calculator. I switched over from using Makefile to CMake, which makes compilation faster as object files are only recompiled when needed instead of being thrown out after every compilation. I am working bit by bit to re-implement features using better ways and methods.
 
@@ -56,7 +64,6 @@ While I hoped for more Scancodes to trigger, most of the special keys did not tr
 Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although, it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
 
 ![Screenshot (2064)](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c)
-
 
 ***
 
