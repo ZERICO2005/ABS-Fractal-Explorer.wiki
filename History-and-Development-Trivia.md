@@ -44,7 +44,7 @@ I mainly coded in features without thinking about how everything would connect t
 
 Here is roughly how the code works in Version 1.0.31, it's not at all like 1.0.4 because of all the rewritten code. Currently, render.cpp is the longest file at 2607 lines, which is because it contains lots of functions and code that should probably be put into separate files. Some of the functions in render.cpp handle the GUI (Dear ImGui), fractal parameters, monitor/display list, and a few other things not directly related to the original purpose of displaying a uint8_t* onto a window.
 
-render.cpp is almost as long as the 2772 line 99KB main.c file from Super-Sweeper 0.58 (2022/12/31) before I started using header files.
+render.cpp is almost as long as the 2772 line 99KB main.c file from Super-Sweeper 0.58 (2022/12/31) before I started using header files. Although having the entire game (Which compiled to ~32KB) in a singular main.c file made it easy to port version 0.47.0 to Windows.
 
 ![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/9b3d5fce-8153-43ff-a80b-726f32a3887f)
 
