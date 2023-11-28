@@ -46,7 +46,7 @@ Here is roughly how the code works in Version 1.0.31, it's not at all like 1.0.4
 
 render.cpp is almost as long as the 2772 line 99KB main.c file from Super-Sweeper 0.58 (2022/12/31) before I started using header files. Although having the entire game (Which compiled to ~32KB) in a singular main.c file made it easy to port version 0.47.0 to Windows.
 
-<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/9b3d5fce-8153-43ff-a80b-726f32a3887f" alt="v1.0.31-code-map" width=85%>
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/9b3d5fce-8153-43ff-a80b-726f32a3887f" alt="v1.0.31-code-map" width=100%>
 
 On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asynchronous threading in the works along with a proper GUI instead of the one that used a graphics library ported from a graphing calculator. I switched over from using Makefile to CMake, which makes compilation faster as object files are only recompiled when needed instead of being thrown out after every compilation. I am working bit by bit to re-implement features using better ways and methods.
 
