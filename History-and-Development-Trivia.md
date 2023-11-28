@@ -5,7 +5,7 @@ This page covers the history and development of ABS-Fractal-Explorer and previou
 I created my first fractal on May 21st 2021 in Scratch. I later developed the Scratch project into a [Mandelbrot Fractal Explorer](
 https://scratch.mit.edu/projects/527482985/). It has 10 different fractals to explore. Scratch however is not the fastest for rendering Fractals, there was a reason I included a digit for hours in the timer.
 
-![Scratch Demo](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/2983ba70-01ec-462d-9cee-567d0299e0d7)
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/2983ba70-01ec-462d-9cee-567d0299e0d7" alt="Scratch Demo" width=70%>
 
 ## JavaScript
 JavaScript was significantly faster than Scratch, but was a bit more complicated. Since I couldn't figure out how to get an image to display, I printed a long list of numbers for the image data instead. I would then use Scratch to convert the list of numbers into an image as shown in this [video](https://youtu.be/cbsztdYy97U?si=RNTTA6YlNkRTvDnO).
@@ -38,7 +38,7 @@ FracExpKB files follow a similar structure and format to FracExp files with some
 ## Version 1.0.4 Code Map
 I mainly coded in features without thinking about how everything would connect together. So now I have to refactor a bunch of things. The diagram below is from August 27th 2023 when I was coding ABS-Fractal-Explorer version 1.0.4. Based on version 1.0.8, version 1.1.0 will probably release with a similar structure. Current goals for version 1.0.9 are to get asynchronous threads (So I/O and rendering can happen independently), and to properly integrate Dear ImGUI into the UI instead of having it in a separate window.
 
-![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f6290c6e-add9-44c3-9e1e-082b79bd4d53)
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f6290c6e-add9-44c3-9e1e-082b79bd4d53" alt="v1.0.4-code-map" width=85%>
 
 ## Version 1.0.31 Code Map
 
@@ -46,7 +46,7 @@ Here is roughly how the code works in Version 1.0.31, it's not at all like 1.0.4
 
 render.cpp is almost as long as the 2772 line 99KB main.c file from Super-Sweeper 0.58 (2022/12/31) before I started using header files. Although having the entire game (Which compiled to ~32KB) in a singular main.c file made it easy to port version 0.47.0 to Windows.
 
-![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/9b3d5fce-8153-43ff-a80b-726f32a3887f)
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/9b3d5fce-8153-43ff-a80b-726f32a3887f" alt="v1.0.31-code-map" width=85%>
 
 On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asynchronous threading in the works along with a proper GUI instead of the one that used a graphics library ported from a graphing calculator. I switched over from using Makefile to CMake, which makes compilation faster as object files are only recompiled when needed instead of being thrown out after every compilation. I am working bit by bit to re-implement features using better ways and methods.
 
@@ -55,7 +55,7 @@ On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asy
 ## The Complete Keyboard
 In version 1.0.12 (2023/10/29), the Keyboard graphic was expanded to include all 242 SDL2 Scancodes. I grabbed every Keyboard in the house (Although my brother had some resistance) and tested how many Scancodes I would get. I was surprised the AC (Application Control) keys triggered, but otherwise, most Scancodes didn't trigger, and some only worked on half of the keyboards I tested.
 
-![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/cdf223ae-decc-43ac-a234-d9c74a2da182)
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/cdf223ae-decc-43ac-a234-d9c74a2da182" alt="complete-keyboard" width=85%>
 
 While I hoped for more Scancodes to trigger, most of the special keys did not trigger a Scancode. One keyboard had two different keys that sent a "Media Select" Scancode. I did notice that some function keys would briefly send Ctrl/Shift/Meta Scancodes to preform some functions such as taking screenshots. The weirdest result was my laptop where the Mic Mute button triggered the "Z" and "Minus" Scancodes oddly.
 
@@ -63,7 +63,7 @@ While I hoped for more Scancodes to trigger, most of the special keys did not tr
 
 Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although, it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
 
-![Screenshot (2064)](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c)
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c" alt="game-controller-keybinds" width=85%>
 
 ***
 
