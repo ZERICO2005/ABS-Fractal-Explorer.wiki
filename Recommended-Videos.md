@@ -1,4 +1,4 @@
-This page contains a list of [Fractal videos](https://youtube.com/playlist?list=PLBr-rRwxosMaBOJQZGlthCWzQAiUjzKnF&si=hi1SBy-UtwZxLlB2) made by [zerico2005](https://youtube.com/@ZERICO2005?si=aIQoMJeW6C0FlsA-)
+This page contains a list of [Fractal videos](https://youtube.com/playlist?list=PLBr-rRwxosMaBOJQZGlthCWzQAiUjzKnF&si=hi1SBy-UtwZxLlB2) made by [ZERICO2005](https://youtube.com/@ZERICO2005?si=aIQoMJeW6C0FlsA-) and [ZERlCO2005](https://www.youtube.com/@ZERlCO2005)
 * [75 Mandelbrot Variants](https://youtu.be/HeUpSzC1vzU?si=9Bq7lSvvK7BFDrBr)
 <br>Showing several Quadratic Mandelbrot variants.
 * [330 Cubic Fractals](https://youtu.be/NDi_4DVy8-E?si=hxtB2bwAqwMlTng7) or the [Super Sonic Edition](https://youtu.be/QmzAZqepxns?si=y4iUXJLJzzMVnRrl)
