@@ -1,4 +1,5 @@
 # How to Compile
+(2023, November 28th)
 
 Here is a guide on how to download and setup a GCC, MINGW64, MSYS2 terminal programming environment to compile ABS-Fractal-Explorer. Following this guide can ensure maximum compatibility when sharing/distributing code, along with allowing code to work on both Windows and Linux.
 
@@ -37,7 +38,7 @@ Go to something like `C:/msys64/mingw64/bin` in Command Prompt as an Admin, and 
 In the Windows search bar, type `Edit the system environment variables`. Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. Check to see if `C:\msys64\mingw64\bin` has been added; if not, then click `New` to manually add it in.
 
 ## 3. Cloning from GitHub
-Now that everything __should__ be set up, we can use Git Bash to clone ABS-Fractal-Explorer from GitHub.
+Now that everything _should_ be set up, we can use Git Bash to clone ABS-Fractal-Explorer from GitHub.
 
 ## 4. Dear Imgui Setup
 To compile, you may need a few to all of the following files in `./imgui`. The files can be obtained from the Dear Imgui GitHub repository https://github.com/ocornut/imgui. Additionally, changing `<SDL.h>` to `<SDL2/SDL.h>` could help if things are not working correctly.
@@ -59,3 +60,8 @@ To compile, you may need a few to all of the following files in `./imgui`. The f
 
 ## 5. Compiling with Cmake
 Set MSYS2 to the project's directory (Put the directory/path in quotes), and then do `cd build`. Afterwards, run `cmake ..` to generate the build files so we can compile the code. Once that is done, type `ninja` to compile the code. The `.exe` file should be in `./build/bin`.
+
+See Also:
+* [History and Development Trivia](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/History-and-Development-Trivia)
+* [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
+* Dev-log for [ABS-Fractal-Explorer v1.0.1](https://youtu.be/KEQjd0TcA6g?si=vIbCtu-4Sn17wxu0) on YouTube
