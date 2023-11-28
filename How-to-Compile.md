@@ -34,14 +34,14 @@ Optional: (Not needed, but can be helpful)
 
 ## 2. Path/Environment Variables
 Go to something like `C:/msys64/mingw64/bin` in Command Prompt as an Admin, and then run `mklink make mingw32-make.exe`.
-In the Windows search bar, type `Edit the system enviroment variables`. Then click on `Enviroment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. Check to see if `C:\msys64\mingw64\bin` has been added; if not, then click `New` to manually add it in.
+In the Windows search bar, type `Edit the system environment variables`. Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. Check to see if `C:\msys64\mingw64\bin` has been added; if not, then click `New` to manually add it in.
 
 ## 3. Cloning from GitHub
 Now that everything __should__ be set up, we can use Git Bash to clone ABS-Fractal-Explorer from GitHub.
 
 ## Step 4. Dear Imgui Setup
 To compile, you may need a few to all of the following files in `./imgui`
-The files can be obtained from the Dear Imgui github repository https://github.com/ocornut/imgui
+The files can be obtained from the Dear Imgui GitHub repository https://github.com/ocornut/imgui
 Additionally, changing `<SDL.h>` to `<SDL2/SDL.h>` could help if things are not working correctly.
 * imconfig.h
 * imgui.cpp
