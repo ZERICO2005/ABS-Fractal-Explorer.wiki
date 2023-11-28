@@ -69,5 +69,6 @@ Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Alth
 
 See Also:
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
+* [How to Compile](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/How-to-Compile)
 * [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
 * [Fractal Videos](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Recommended-Videos)
