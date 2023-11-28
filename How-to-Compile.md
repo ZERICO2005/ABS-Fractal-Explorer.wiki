@@ -40,9 +40,7 @@ In the Windows search bar, type `Edit the system environment variables`. Then cl
 Now that everything __should__ be set up, we can use Git Bash to clone ABS-Fractal-Explorer from GitHub.
 
 ## 4. Dear Imgui Setup
-To compile, you may need a few to all of the following files in `./imgui`
-The files can be obtained from the Dear Imgui GitHub repository https://github.com/ocornut/imgui
-Additionally, changing `<SDL.h>` to `<SDL2/SDL.h>` could help if things are not working correctly.
+To compile, you may need a few to all of the following files in `./imgui`. The files can be obtained from the Dear Imgui GitHub repository https://github.com/ocornut/imgui. Additionally, changing `<SDL.h>` to `<SDL2/SDL.h>` could help if things are not working correctly.
 * imconfig.h
 * imgui.cpp
 * imgui.h
