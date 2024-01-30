@@ -26,6 +26,8 @@ I wanted to make a proper Fractal Exploration application that anyone could down
 
 # ABS-Fractal-Explorer
 
+![ABS-IconF-256x256](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/fafd1f92-5f56-4ea8-b232-aefeb5fddedf)
+
 ## FracExp files
 [FracExp](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files) files used to just be a Struct binary file. At first it was just a 64bit hash to check for corruption followed by the parameters, but later it also included the ABS-Fractal-Explorer version number for future proofing. Afterwards it included a version number for the FracExp file itself, because it is possible that it may change and update at a different rate to the software itself. The first versions of the FracExp file were used between versions <Needs conformation> 1.0.3 - 1.0.5 before major changes to ABS-Fractal-Explorer broke their functionality.
 
@@ -64,6 +66,8 @@ While I hoped for more Scancodes to trigger, most of the special keys did not tr
 Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Although, it will probably be awhile before Game Controllers will be supported in ABS-Fractal-Explorer. Google Slides is excellent for drawing things!
 
 <img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c" alt="game-controller-keybinds" width=85%>
+
+(2024/01/30) After thinking it over, it would be better if the bumpers and the d-pad were switched. Most controllers have analog L2 and R2 buttons which would be great for zooming in/out. R1 and R2 could be used to adjust iterations, then the d-pad for incrementing the fractal id/family.
 
 ***
 
