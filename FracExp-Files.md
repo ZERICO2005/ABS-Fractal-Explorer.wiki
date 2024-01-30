@@ -1,5 +1,7 @@
 `.FracExp` files store Fractal metadata which can be opened in ABS-Fractal-Explorer.
 
+![ABS-Fractal-Data-256x256](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/0eb282ca-ac6c-4a34-beab-a50e872f33a1)
+
 # What are FracExp Files?
 
 FracExp files are used to share Fractals with others. With the default key-binds, pressing `H` will save the current Fractal as a FracExp file. FracExp files will store a Fractals metadata, which includes coordinates, iterations, the Fractal ID number, the Type of Fractal, along with other parameters.
