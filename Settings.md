@@ -24,7 +24,8 @@ Adjust zoom value to power: Changes the displayed zoom value to be relative to t
 Getting the maximum bounded distance was fairly simple. Getting the minimum bounded distance involved a lot of random guesses until I got the formula figured out. I knew that the minimum bounded distance for the Quadratic fractals was exactly 0.25 or exactly 1/4, so I had to find what algebraic number ~0.3849 simplified to for the Cubic fractals. Getting the general formula for the minimum bounded distance was easy once I figured out the Cubic analytical value.
 
 Red is the maximum bounded distance. Blue is the minimum bounded distance. Both values approach 1.0 as the power of the fractal approaches infinity.
-![image](https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a9af19f8-8108-4525-bfb3-f718a812b7a4)
+
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/f4823fff-6895-44ee-ace6-9eb0451af053" alt="Equation-Graphs-In-Desmos" width=70%>
 
 Breakout Value: High value will give smoother coloring. If the Breakout Value is less than the maximum bounded distance than some parts of the fractal will be clipped.
 
