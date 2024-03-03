@@ -3,6 +3,8 @@
 
 This is a very rough guide on how to compile ABS-Fractal-Explorer v1.0.2 on a Windows Vista 32bit system. You will also need an internet connection.
 
+Currently, this guide is incomplete as I try to resolve some issues of `std::thread` not being included correctly.
+
 ## 0. Recommended Software
 7-Zip: https://7-zip.org
 <br>Very handy for unzipping/extracting files. Latest version works on Windows Vista 32bit
