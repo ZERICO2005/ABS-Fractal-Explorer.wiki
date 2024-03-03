@@ -12,8 +12,8 @@ Currently, this guide is incomplete as I try to resolve some issues of `std::thr
 Notepad++ (6.2.3): https://notepad-plus-plus.org/downloads/
 <br>A decent text editor that supports syntax highlighting. Most recent version won't work, but version 6.2.3 does work on Windows Vista 32bit. Not sure if Version 7.X.X or later works
 
-### Displaying Hidden Folders and File Extensions:
-It can be annoying to navigate through File-Explorer when file extensions and hidden folders are not shown. To fix this, go to Computer/File-Explorer, then click on `Organize`, and select `Folder and Search Options`. Click on the `View` tab, and click on `Show hidden files and folders` as well as unchecking `Hide extensions for known file types`.
+Displaying Hidden Folders and File Extensions:
+<br>It can be annoying to navigate through File-Explorer when file extensions and hidden folders are not shown. To fix this, go to Computer/File-Explorer, then click on `Organize`, and select `Folder and Search Options`. Click on the `View` tab, and click on `Show hidden files and folders` as well as unchecking `Hide extensions for known file types`.
 
 ## 1. MinGW Setup
 This is the original MinGW, **not** MinGW64. To download, go to the link mentioned in the Wikipedia page https://en.wikipedia.org/wiki/MinGW, which is osdn.net/projects/mingw at the time of writing. The website may take awhile to respond, you may have to reload the webpage, or go back to it later if you can't connect. You go through the download steps and install it, then you wait awhile for everything to download from the same slow to respond website.
