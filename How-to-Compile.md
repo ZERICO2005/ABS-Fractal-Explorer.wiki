@@ -61,6 +61,8 @@ To compile, you may need a few to all of the following files in `./imgui`. The f
 ## 5. Compiling with Cmake
 Set MSYS2 to the project's directory (Put the directory/path in quotes), and then do `cd build`. Afterwards, run `cmake ..` to generate the build files so we can compile the code. Once that is done, type `ninja` to compile the code. The `.exe` file should be in `./build/bin`.
 
+***
+
 See Also:
 * [History and Development Trivia](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/History-and-Development-Trivia)
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
