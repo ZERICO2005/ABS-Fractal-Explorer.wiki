@@ -64,6 +64,7 @@ Set MSYS2 to the project's directory (Put the directory/path in quotes), and the
 ***
 
 See Also:
+* [How to Compile (Windows Vista 32bit)](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/How-to-Compile-(Windows-Vista-32bit))
 * [History and Development Trivia](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/History-and-Development-Trivia)
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
 * Dev-log for [ABS-Fractal-Explorer v1.0.1](https://youtu.be/KEQjd0TcA6g?si=vIbCtu-4Sn17wxu0) on YouTube
