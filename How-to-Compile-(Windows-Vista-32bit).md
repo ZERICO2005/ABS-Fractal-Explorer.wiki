@@ -23,7 +23,8 @@ Go to something like `C:\MinGW\bin` in Command Prompt as an Admin, and then run 
 Follow these directions `Start --> Computer --> Right Click --> Properties --> Advanced System Settings --> Advanced --> Environment Variables`, Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. You will see some dialog box, go to the end of it, which might display something like `;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`, type `;C:\MinGW\bin` at the end of it.
 
 ## 3. Importing the Libraries
-SDL2 and stb_image don't come with MinGW/MSYS, so they have to be copied in manually. I will write how to do so shortly...
+SDL2 and stb_image don't come with MinGW/MSYS, so they have to be copied in manually. You could probably copy them over from MSYS2, from either `C:\msys64\mingw64` or `C:\msys64\mingw32`. You place in `C:\MinGW` as shown in [MinGW.zip](https://github.com/ZERICO2005/ABS-Fractal-Explorer/files/14471808/MinGW.zip).
+
 
 ## 4. Compiling in MSYS
 Navigate to `C:\MinGW\msys\1.0` and click on `msys.bat`. Set MSYS to the project directory by copying the file path in quotations. To paste the file path, you do `Ctrl Shift Insert`, or you can right click the title-bar and go to the `Edit` menu. Once you have the current directory set, 
