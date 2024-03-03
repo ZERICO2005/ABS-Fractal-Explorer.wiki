@@ -16,7 +16,7 @@ It can be annoying to navigate through File-Explorer when file extensions and hi
 ## 1. MinGW Setup
 This is the original MinGW, **not** MinGW64. To download, go to the link mentioned in the Wikipedia page https://en.wikipedia.org/wiki/MinGW, which is osdn.net/projects/mingw at the time of writing. The website may take awhile to respond, you may have to reload the webpage, or go back to it later if you can't connect. You go through the download steps and install it, then you wait awhile for everything to download from the same slow to respond website.
 
-Once you are in the MinGW Installation Manager, select `Basic Setup` on the far left, then Right-Click and `Mark for Installation` the following items: `mingw-developer-toolkit-bin`, `mingw32-base-bin`, `mingw32-base-bin`, `mingw32-gcc-g++-bin`, and `msys-base-bin`. Afterwards, select `Advanced Setup` on the far left, then look for `mingw32-pthreads-w32-dev` and mark it for installation. When you are ready to install the packages, go the the top left and click 
+Once you are in the MinGW Installation Manager, select `Basic Setup` on the far left, then Right-Click and `Mark for Installation` the following items: `mingw-developer-toolkit-bin`, `mingw32-base-bin`, `mingw32-base-bin`, `mingw32-gcc-g++-bin`, and `msys-base-bin`. Afterwards, select `Advanced Setup` on the far left, then look for `mingw32-pthreads-w32-dev` and mark it for installation. When you are ready to install the packages, go the the top left, click on `Installation`, then click `Apply Changes`.
 
 ## 2. Path/Environment Variables
 Go to something like `C:\MinGW\bin` in Command Prompt as an Admin, and then run `mklink make mingw32-make.exe`.
