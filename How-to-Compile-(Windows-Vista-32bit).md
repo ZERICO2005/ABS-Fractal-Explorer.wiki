@@ -15,6 +15,6 @@ This is the original MinGW, **not** MinGW64. To download, go to the link mention
 
 ## 2. Path/Environment Variables
 Go to something like `C:\MinGW\bin` in Command Prompt as an Admin, and then run `mklink make mingw32-make.exe`.
-Follow these directions `Start --> Computer --> Right Click --> Properties --> Advanced System Settings --> Advanced --> Environment Variables`, Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. You will see some dialog box, go to the end of it, which might display something like `;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`, type `;C:\MinGW\bin` at the end of it.`
+Follow these directions `Start --> Computer --> Right Click --> Properties --> Advanced System Settings --> Advanced --> Environment Variables`, Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. You will see some dialog box, go to the end of it, which might display something like `;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`, type `;C:\MinGW\bin` at the end of it.
 
 Not sure what to do next, so I will add it in later.
