@@ -24,11 +24,15 @@ Once you are in the MinGW Installation Manager, select `Basic Setup` on the far 
 Go to something like `C:\MinGW\bin` in Command Prompt as an Admin, and then run `mklink make mingw32-make.exe`.
 Follow these directions `Start --> Computer --> Right Click --> Properties --> Advanced System Settings --> Advanced --> Environment Variables`, Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. You will see some dialog box, go to the end of it, which might display something like `;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`, type `;C:\MinGW\bin` at the end of it.
 
-## 3. Importing the Libraries
-SDL2 and stb_image don't come with MinGW/MSYS, so they have to be copied in manually. You could probably copy them over from MSYS2, from either `C:\msys64\mingw64` or `C:\msys64\mingw32`. You place in `C:\MinGW` as shown in [MinGW.zip](https://github.com/ZERICO2005/ABS-Fractal-Explorer/files/14471808/MinGW.zip).
+## 3. SDL2
+Download SDL2-devel-2.0.3-mingw.tar.gz from [libsdl.org](libsdl.org/release/), or download it directly from [here](libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz). Since we are on a 32bit system, we will use `i686-w64-mingw32`. To be continued...
 
+## 4. Importing other Libraries
+stb is needed to write/save images. You can place the folder with all of its include files in `MinGW\include\stb`
 
-## 4. Compiling in MSYS
+~~SDL2 and stb_image don't come with MinGW/MSYS, so they have to be copied in manually. You could probably copy them over from MSYS2, from either `C:\msys64\mingw64` or `C:\msys64\mingw32`. You place in `C:\MinGW` as shown in [MinGW.zip](https://github.com/ZERICO2005/ABS-Fractal-Explorer/files/14471808/MinGW.zip).~~
+
+## 5. Compiling in MSYS
 Navigate to `C:\MinGW\msys\1.0` and click on `msys.bat`. Set MSYS to the project directory by copying the file path in quotations. To paste the file path, you do `Ctrl Shift Insert`, or you can right click the title-bar and go to the `Edit` menu. Once you have the current directory set, 
 
 ***
