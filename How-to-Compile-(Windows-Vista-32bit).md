@@ -25,7 +25,7 @@ Go to something like `C:\MinGW\bin` in Command Prompt as an Admin, and then run 
 Follow these directions `Start --> Computer --> Right Click --> Properties --> Advanced System Settings --> Advanced --> Environment Variables`, Then click on `Environment Variables`, afterwards click on the row that says `Path` under `System variables` and click `Edit`. You will see some dialog box, go to the end of it, which might display something like `;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`, type `;C:\MinGW\bin` at the end of it.
 
 ## 3. SDL2
-Download SDL2-devel-2.0.3-mingw.tar.gz from [libsdl.org](https://libsdl.org/release/), or download it directly from [here](https://libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz). Since we are on a 32bit system, we will use `i686-w64-mingw32`. To be continued...
+Download SDL2-devel-2.0.3-mingw.tar.gz from [libsdl.org](https://libsdl.org/release/), or download it directly from [here](https://libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz). Since we are on a 32bit system, we will use `i686-w64-mingw32`. Take the bin, include, lib, and share directories and copy them over into `C:\MinGW`. According to some Stack-Overflow posts, SDL2-devel-2.0.3 has some bug with `winapifamily.h`, to fix it replace the code in `SDL_platform.h` with this: https://raw.githubusercontent.com/libsdl-org/SDL/1496be6e4b3d732eaa46a691590cb06a630c866b/include/SDL_platform.h.
 
 ## 4. Importing other Libraries
 stb is needed to write/save images. You can place the folder with all of its include files in `MinGW\include\stb`
