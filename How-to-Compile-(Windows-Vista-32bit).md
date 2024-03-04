@@ -3,8 +3,6 @@
 
 This is a very rough guide on how to compile ABS-Fractal-Explorer v1.0.2 on a Windows Vista 32bit system. You will also need an internet connection.
 
-I am currently trying to resolve some issues of `std::thread` not working with MinGW. Otherwise ABS-Fractal-Explorer compiles on 32bit Windows Vista SP2, although single threaded.
-
 ## 0. Recommended Software
 7-Zip: https://7-zip.org
 <br>Very handy for unzipping/extracting files. Latest version works on Windows Vista 32bit
@@ -27,12 +25,26 @@ Follow these directions `Start --> Computer --> Right Click --> Properties --> A
 ## 3. SDL2
 Download SDL2-devel-2.0.3-mingw.tar.gz from [libsdl.org](https://libsdl.org/release/), or download it directly from [here](https://libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz). Since we are on a 32bit system, we will use `i686-w64-mingw32`. Take the bin, include, lib, and share directories and copy them over into `C:\MinGW`. According to some Stack-Overflow posts, SDL2-devel-2.0.3 has some bug with `winapifamily.h`, to fix it replace the code in `SDL_platform.h` with this: https://raw.githubusercontent.com/libsdl-org/SDL/1496be6e4b3d732eaa46a691590cb06a630c866b/include/SDL_platform.h.
 
-## 4. Importing other Libraries
+## 4. std::thread in MinGW
+`#include<thread>` and std::thread don't work in MinGW out of the box, so we will have to use a work around to fix this. You can obtain some header files from this GitHub Repo: https://github.com/meganz/mingw-std-threads. Afterwards copy the header files into the ./src directory of ABS-Fractal-Explorer v1.0.2.
+
+`mingw.thread.h` may ask you to to define `_WIN32_WINNT`. Defining it it `gamma.h` can result in redefinition warnings, so one thing you can do is going to lines 60 to 62 of `mingw.thread.h`, commenting them out, and adding the code below to set `_WIN32_WINNT` for `mingw.thread.h`.
+```
+#ifndef _WIN32_WINNT
+#define _WIN32_WINNT 0x0600
+#endif
+```
+0x0600 is NT 6.0 (Windows Vista), and 0x0601 is NT 6.1 (Windows 7). Other operating system codes are listed here: https://learn.microsoft.com/en-us/cpp/porting/modifying-winver-and-win32-winnt?view=msvc-170
+
+
+Additionally, you can uncomment `#define DISABLE_MULTITHREADING` in `gamma.h` to compile ABS-Fractal-Explorer v1.0.2 without multi-threading.
+
+## 5. Importing other Libraries
 stb is needed to write/save images. You can place the folder with all of its include files in `MinGW\include\stb`
 
 ~~SDL2 and stb_image don't come with MinGW/MSYS, so they have to be copied in manually. You could probably copy them over from MSYS2, from either `C:\msys64\mingw64` or `C:\msys64\mingw32`. You place in `C:\MinGW` as shown in [MinGW.zip](https://github.com/ZERICO2005/ABS-Fractal-Explorer/files/14471808/MinGW.zip).~~
 
-## 5. Compiling in MSYS
+## 6. Compiling in MSYS
 Navigate to `C:\MinGW\msys\1.0` and click on `msys.bat`. Set MSYS to the project directory by copying the file path in quotations. To paste the file path, you do `Ctrl Shift Insert`, or you can right click the title-bar and go to the `Edit` menu. Once you have the current directory set, 
 
 ***
