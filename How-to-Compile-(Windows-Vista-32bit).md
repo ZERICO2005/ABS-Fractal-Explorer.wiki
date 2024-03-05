@@ -28,7 +28,7 @@ Download SDL2-devel-2.0.3-mingw.tar.gz from [libsdl.org](https://libsdl.org/rele
 ## 4. std::thread in MinGW
 `#include<thread>` and std::thread don't work in MinGW out of the box, so we will have to use a work around to fix this. You can obtain some header files from this GitHub Repo: https://github.com/meganz/mingw-std-threads. Afterwards copy the header files into the ./src directory of ABS-Fractal-Explorer v1.0.2.
 
-`mingw.thread.h` may ask you to to define `_WIN32_WINNT`. Defining it it `gamma.h` can result in redefinition warnings, so one thing you can do is going to lines 60 to 62 of `mingw.thread.h`, commenting them out, and adding the code below to set `_WIN32_WINNT` for `mingw.thread.h`.
+`mingw.thread.h` may ask you to to define `_WIN32_WINNT`. Defining it it `gamma.h` can result in redefinition warnings, so one thing you can do is going to lines 60 to 62 of `mingw.thread.h`, commenting them out, and adding the code below to set `_WIN32_WINNT` for `mingw.thread.h`. You can also comment out lines 44 to 46 to remove/dismiss the pragma message that pops up.
 ```
 #ifndef _WIN32_WINNT
 #define _WIN32_WINNT 0x0600
