@@ -1,7 +1,7 @@
 # How to Compile (Windows Vista 32bit)
 (2024, March 4th)
 
-This is a very rough guide on how to compile ABS-Fractal-Explorer v1.0.2 on a Windows Vista 32bit system. You will also need an internet connection.
+This guide will show you how to compile ABS-Fractal-Explorer v1.0.2 on a Windows Vista 32bit system. You will also need an internet connection.
 
 ## 0. Recommended Software
 7-Zip: https://7-zip.org
@@ -45,7 +45,13 @@ stb is needed to write/save images. You can place the folder with all of its inc
 ~~SDL2 and stb_image don't come with MinGW/MSYS, so they have to be copied in manually. You could probably copy them over from MSYS2, from either `C:\msys64\mingw64` or `C:\msys64\mingw32`. You place in `C:\MinGW` as shown in [MinGW.zip](https://github.com/ZERICO2005/ABS-Fractal-Explorer/files/14471808/MinGW.zip).~~
 
 ## 6. Compiling in MSYS
+(I haven't tried to use Git Bash on Windows Vista yet, so you may have to clone the repo through other means, such as downloading the zip file of the repo)
+
 Navigate to `C:\MinGW\msys\1.0` and click on `msys.bat`. Set MSYS to the project directory by copying the file path in quotations. To paste the file path, you do `Ctrl Shift Insert`, or you can right click the title-bar and go to the `Edit` menu. Once you have the current directory set, 
+
+## 7. Striping the Executable File (Optional)
+
+If you run the `.exe` on Windows 10, Windows defend may flag the program for `Win32/Wactac.B!ml`. To prevent this from happening, you will have to run a `strip` command on the `.exe` to remove all symbols and debug information. After the code compiles in MSYS, you would just need to type `strip ./bin/Program-Name.exe`. This also has the additional benefit of reducing the size of the executable.
 
 ***
 
