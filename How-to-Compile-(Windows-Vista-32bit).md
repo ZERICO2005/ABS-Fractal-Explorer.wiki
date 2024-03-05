@@ -34,7 +34,7 @@ Download SDL2-devel-2.0.3-mingw.tar.gz from [libsdl.org](https://libsdl.org/rele
 #define _WIN32_WINNT 0x0600
 #endif
 ```
-0x0600 is NT 6.0 (Windows Vista), and 0x0601 is NT 6.1 (Windows 7). Other operating system codes are listed here: https://learn.microsoft.com/en-us/cpp/porting/modifying-winver-and-win32-winnt?view=msvc-170
+`0x0600` is NT 6.0 (Windows Vista), and `0x0601` is NT 6.1 (Windows 7). Other operating system codes are listed here: https://learn.microsoft.com/en-us/cpp/porting/modifying-winver-and-win32-winnt?view=msvc-170
 
 
 Additionally, you can uncomment `#define DISABLE_MULTITHREADING` in `gamma.h` to compile ABS-Fractal-Explorer v1.0.2 without multi-threading.
