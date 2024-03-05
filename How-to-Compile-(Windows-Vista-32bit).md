@@ -8,7 +8,7 @@ This guide will show you how to compile ABS-Fractal-Explorer v1.0.2 on a Windows
 <br>Very handy for unzipping/extracting files. Latest version works on Windows Vista 32bit
 
 Notepad++ (6.2.3): https://notepad-plus-plus.org/downloads/
-<br>A decent text editor that supports syntax highlighting. Most recent version won't work, but version 6.2.3 does work on Windows Vista 32bit. Not sure if Version 7.X.X or later works
+<br>A decent text editor that supports syntax highlighting. Most recent version won't work, but version 6.2.3 does work on Windows Vista 32bit. Not sure if version 7.X.X or later works
 
 Displaying Hidden Folders and File Extensions:
 <br>It can be annoying to navigate through File-Explorer when file extensions and hidden folders are not shown. To fix this, go to Computer/File-Explorer, then click on `Organize`, and select `Folder and Search Options`. Click on the `View` tab, and click on `Show hidden files and folders` as well as unchecking `Hide extensions for known file types`.
