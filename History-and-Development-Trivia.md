@@ -52,6 +52,13 @@ render.cpp is almost as long as the 2772 line 99KB main.c file from Super-Sweepe
 
 On October 23rd 2023, I decided to rewrite a lot of things. Now the code has asynchronous threading in the works along with a proper GUI instead of the one that used a graphics library ported from a graphing calculator. I switched over from using Makefile to CMake, which makes compilation faster as object files are only recompiled when needed instead of being thrown out after every compilation. I am working bit by bit to re-implement features using better ways and methods.
 
+## Support for 32bit Windows Vista
+
+On March 4th 2024, I got ABS-Fractal-Explorer v1.0.2 to compile and run on 32bit Windows Vista. It was a bit tricky since MinGW64 and MSYS2 don't support 32bit Windows Vista, but I was able to get the older MinGW and msys.bat to work. Read how its all done [here](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/How-to-Compile-(Windows-Vista-32bit)).
+
+<img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/e725cced-3a47-453b-84e0-26d651a45465" alt="ABS-Fractal-Explorer v1.0.2 running on 32bit Windows Vista, next to ABS-Fractal-Explorer v1.1.5 running on 64bit Windows 10" width=60%>
+ABS-Fractal-Explorer v1.0.2 running on 32bit Windows Vista, next to ABS-Fractal-Explorer v1.1.5 running on 64bit Windows 10.
+
 # Miscellaneous
 
 ## The Complete Keyboard
