@@ -13,7 +13,7 @@ fp128: ~10.0^32.5 (Although it is very slow to render with)
 ```
 The CPU supports all precision levels while the GPU only supports fp32 and fp64.
 
-Some GPU's can preform fp16 operations a bit faster than fp32 due to special hardware; but when the smallest representable number greater than 1.0 is 1.00097656 or ~1.001, it quickly starts to become a major limiting factor. Resulting in an incredible maximum zoom of 10^1.8.
+Some GPU's can preform fp16 operations a bit faster than fp32 due to special hardware; but when the smallest representable number greater than 1.0 is about 1.001 (1.0009765625), it quickly starts to become a major limiting factor. Resulting in an incredible maximum zoom of 10^1.8.
 # Image Aspect Ratio
 The central 1:1 square of radius `1.0 / 10.0^zoom` will always be visible no matter what aspect ratio the screen/window is. This can be helpful if you are wanting to take photos or screenshots because the center 1:1 square is guaranteed to be inside the picture/frame. If you are using a wide aspect ratio, extra pixels are added to the left and right sides of the screen; and if you are using a tall aspect ratio, the extra pixels are instead added to the top and bottom.
 
