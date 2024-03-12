@@ -1,5 +1,7 @@
 # ABS-Fractal-Explorer Config File
-`fracExpConfig` files are intended to store user preferances. `fracExp` files are intended for storing/sharing fractals, and `fracExpKB` files are used for storing keybinds.
+`fracExpConfig` files are intended to store user preferances. `fracExp` files are intended for storing/sharing fractals, and `fracExpKB` files are used for storing key-binds.
+
+Based on ABS-Fractal-Explorer v1.1.7 (2024/03/11). Future versions might not line up with this page.
 
 # Version
 Contains the version (Major, Minor, Patch, Tags, Release Date, etc.) of ABS-Fractal-Explorer that the `fracExpConfig` file was exported/saved from. Also contains the `Export_Time`, which states the time the config file was saved at.
