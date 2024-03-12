@@ -128,3 +128,9 @@ HDR images might be supported in the future.
 * 85-94: High quality
 * 60-84: Medium quality
 * 25-59: Low quality (Not recommended)
+
+
+***
+See Also:
+* [FracExp](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files) fractal files
+* [FracExpKB](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls#fracexpkb-files) key-bind files
