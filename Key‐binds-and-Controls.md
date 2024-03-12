@@ -110,3 +110,5 @@ See Also:
 * [Key-bind Function List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List)
 * [SDL2 Scancodes](https://wiki.libsdl.org/SDL2/SDL_Scancode)
 * [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
+* [FracExpConfig](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExpConfig-Files) config files
+* [FracExp](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files) fractal files
