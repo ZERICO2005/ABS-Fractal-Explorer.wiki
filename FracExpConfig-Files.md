@@ -118,6 +118,8 @@ HDR images might be supported in the future.
 
 ## PNG_Compression_Level
 *(8)*<br>
+PNG images use *lossless* compression, using higher compression levels yeilds smaller file sizes.
+
 * Level 9: Smallest file-size
 * Level 7-8: Smaller file-size (Recommended)
 * Level 5-6: Balanced
@@ -126,6 +128,10 @@ HDR images might be supported in the future.
 
 ## JPG_Quality_Level
 *(95)*<br>
+JPG/JPEG images use *lossy* compression, which allows them to have a smaller file size than PNG images at the expense of image quality.
+
+With a quality level of 95-100, JPG/JPEG images can take up only 25-60% the size of a PNG image. It is strongly advised that you use quality level 90 or above to reduce compression artifacts in fractal images.
+
 * 95-100: Very high quality (Recommended)
 * 85-94: High quality
 * 60-84: Medium quality
