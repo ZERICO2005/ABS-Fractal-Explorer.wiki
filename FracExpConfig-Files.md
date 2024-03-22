@@ -1,7 +1,5 @@
 # ABS-Fractal-Explorer Config File
-`fracExpConfig` files are intended to store user preferances. `fracExp` files are intended for storing/sharing fractals, and `fracExpKB` files are used for storing key-binds.
-
-Based on ABS-Fractal-Explorer v1.1.7 (2024/03/11). Future versions might not line up with this page.
+`fracExpConfig` files are intended to store user preferances. `fracExp` files are intended for storing/sharing fractals, and `fracExpKB` files are used for storing keybinds.
 
 # Version
 Contains the version (Major, Minor, Patch, Tags, Release Date, etc.) of ABS-Fractal-Explorer that the `fracExpConfig` file was exported/saved from. Also contains the `Export_Time`, which states the time the config file was saved at.
@@ -13,7 +11,7 @@ Differing Major/Minor versions may not be compatible with each other as fields m
 ## AutoLoad_Config_File 
 *(true)*<br>
 Automatically imports `./config.fracExpConfig`. If the file does not exist or this is set to `false`, the default configuration will be used.
-	
+
 ## AutoSave_Config_File
 *(true)*<br>
 Automatically exports configurations to `./config.fracExpConfig`
@@ -35,29 +33,44 @@ global sensitivity adjusts all sensitivities by the same amount.
 # Display_Preferences
 ## Display_Bootup_Type
 *(0 Automatic)*<br>
-Configures how the program should determine which display to open on. Doesn't have an effect if the system only has one monitor.
+Configures how the program should determine which display to open on. Doesn't have an effect if the system only has one monitor. 
 
-0. Automatic (Currently just display 1)
-1. First Display
-2. Last Display
-3. Specific Display (Opens on a specific display as defined by `Specific_Bootup_Display`, or the `Last Display` if it is not available)
+0. Automatic: Goes through a multi-step process to determine which display to use
+* If the current and previous `Display_Config_Hash` values match, the display will open on the `Previous_Display_Used`.
+* If the current and previous `Display_Config_Hash` do **not** match, or the `Previous_Display_Used` is not set, the display will open on the `Cursors Position`.
+* If the `Cursor Position` display is invalid, the `Primary Display` will be used.
+* If the `Primary Display` is also invalid, then the first valid display will be used.
+* If none of the displays are valid, then the display with the highest resolution will be used.
+1. Cursor Position
+2. Primary Display
+2. First Display
+3. Last Display
+4. Specific Display (Opens on a specific display as defined by `Specific_Bootup_Display`, or the `Last Display` if it is not available)
 
-Directional Based: (Based on a displays position)
-4. Left
-5. Right
-6. Center (Not implemented)
-7. Top
-8. Bottom
-9. Top-Left (Not implemented)
-10. Top-Right (Not implemented)
-11. Bottom-Left (Not implemented)
-12. Bottom-Right (Not implemented)
+Directional Based: (Calculated from the center cordinate of a display)
+5. Left
+6. Right
+7. Center
+8. Top
+9. Bottom
+10. Top-Left
+11. Top-Right
+12. Bottom-Left
+13. Bottom-Right
 
 Attribute Based:
-13. Highest Resolution
-14. Highest Framerate
-15. Lowest Resolution
-16. Lowest Framerate
+14. Highest Resolution
+15. Highest Framerate
+16. Lowest Resolution
+17. Lowest Framerate
+18. Widest Aspect Ratio
+19. Tallest Aspect Ratio
+
+## Previous_Display_Used
+Stores which display the center of window was on when the application was closed.
+
+## Display_Config_Hash
+Generates a unique hash value for your display configuration. When `Display_Bootup_Type` is set to  `0 Automatic`, this hash value is used to detect if the display configuration has changed.
 
 ## Specific_Bootup_Display
 
@@ -70,10 +83,32 @@ Opens the application in windowed-fullscreen.
 ## ScaleWindowToScreenSize
 *(true)*<br>
 When `true`, the initial window size will be determined dynamically from `Bootup_Window_Scale`. When `false`, the initial window size will be set to between the Default and Minimum window size.
+
 ## Bootup_Window_Scale
-*(0.700)
+*(0.700)*<br>
 Determines how much of the display the window will initially take up if `ScaleWindowToScreenSize` is `true`.
 
+## Display_RefreshRate_Type
+*(0 Automatic)*<br>
+Determines how the maximum refresh-rate is determined
+
+0. Automatic (Currently does `1 Current Display`)
+1. Current Display
+2. Highest Refresh-Rate
+3. Lowest Refresh-Rate
+4. Constant Value
+
+## Constant_RefreshRate_Value
+*(60.0)*<br>
+If `Display_RefreshRate_Type` is set to `4 COnstant Value`, it will use the `Constant_RefreshRate_Value` for the maximum refresh-rate.
+
+## Maximum_FPS_Multiplier
+*(1)*<br>
+If `Display_RefreshRate_Type` is *Not* set to `4 Constant Value`, the maximum refresh-rate will be multiplied by a value derived from `Maximum_FPS_Multiplier`
+
+`N == 0`: Multiplied by `1`<br>
+`N > 0`: Multiplied `(N + 1)` times<br>
+`N < 0`: Multiplied `(1 / (-N + 1))` times<br>
 
 # GUI_Settings
 ## LockKeyInputsInMenus
@@ -136,9 +171,3 @@ With a quality level of 95-100, JPG/JPEG images can take up only 25-60% the size
 * 85-94: High quality
 * 60-84: Medium quality
 * 25-59: Low quality (Not recommended)
-
-
-***
-See Also:
-* [FracExp](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files) fractal files
-* [FracExpKB](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls#fracexpkb-files) key-bind files
