@@ -59,6 +59,10 @@ On March 4th 2024, I got ABS-Fractal-Explorer v1.0.2 to compile and run on 32bit
 <img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/e725cced-3a47-453b-84e0-26d651a45465" alt="ABS-Fractal-Explorer v1.0.2 running on 32bit Windows Vista, next to ABS-Fractal-Explorer v1.1.5 running on 64bit Windows 10" width=60%>
 <br>ABS-Fractal-Explorer v1.0.2 running on 32bit Windows Vista, next to ABS-Fractal-Explorer v1.1.5 running on 64bit Windows 10.
 
+## Getting rid of globals and macros
+(2024/03/11 - 2024/03/22 (Or whenever v1.1.8 is released))
+One can compare v1.1.7 rev-0 to v1.1.7 rev-6 and not see much difference when running the program. However, in the source code, many things have been refactored to avoid macros, global variables and several other things. Nearly every file has been touched and review in some part to reduce other bad programming habits from previous commits.
+
 # Miscellaneous
 
 ## The Complete Keyboard
