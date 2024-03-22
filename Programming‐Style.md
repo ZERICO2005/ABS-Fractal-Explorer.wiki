@@ -148,3 +148,8 @@ This document is in the progress of being rewritten.
 	#ifndef HEADER_H
 	#define HEADER_H
 	#endif /* HEADER_H */
+
+***
+See Also:
+* [How-to-Compile](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/How-to-Compile) 
+* [History and Development Trivia](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/History-and-Development-Trivia)
