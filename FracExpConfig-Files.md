@@ -129,7 +129,7 @@ Sets the ImGui Theme.
 
 0. Classic Theme
 1. Dark Theme
-2. Light Theme (Not fully supported, may cause white-on-white text)
+2. Light Theme
 
 ## WindowOpacity:
 *(0.950)*<br>
