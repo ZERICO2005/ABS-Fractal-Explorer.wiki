@@ -51,6 +51,7 @@ Quits current rendering job.
 
 
 See Also:
+* [Configuration Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExpConfig-Files)
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
 * [Key-binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
 * [Key-bind Function List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90bind-Function-List)
