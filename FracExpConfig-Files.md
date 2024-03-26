@@ -73,7 +73,6 @@ Stores which display the center of window was on when the application was closed
 Generates a unique hash value for your display configuration. When `Display_Bootup_Type` is set to  `0 Automatic`, this hash value is used to detect if the display configuration has changed.
 
 ## Specific_Bootup_Display
-
 Determines what display the program will open on if Display_Bootup_Type is set to `Specific Display`.
 
 ## Bootup_Fullscreen (Not Implemented)
@@ -98,9 +97,13 @@ Determines how the maximum refresh-rate is determined
 3. Lowest Refresh-Rate
 4. Constant Value
 
+## Automatically_Update_RefreshRate (Not Implemented)
+*(True)*<br>
+If Display_RefreshRate_Type is set to `0 Automatic` or `1 Current Display`, the refresh-rate will automatically update when the window is moved to another monitor.
+
 ## Constant_RefreshRate_Value
 *(60.0)*<br>
-If `Display_RefreshRate_Type` is set to `4 COnstant Value`, it will use the `Constant_RefreshRate_Value` for the maximum refresh-rate.
+If `Display_RefreshRate_Type` is set to `4 Constant Value`, it will use the `Constant_RefreshRate_Value` for the maximum refresh-rate.
 
 ## Maximum_FPS_Multiplier
 *(1)*<br>
@@ -168,6 +171,11 @@ JPG/JPEG images use *lossy* compression, which allows them to have a smaller fil
 With a quality level of 95-100, JPG/JPEG images can take up only 25-60% the size of a PNG image. It is strongly advised that you use quality level 90 or above to reduce compression artifacts in fractal images.
 
 * 95-100: Very high quality (Recommended)
-* 85-94: High quality
-* 60-84: Medium quality
-* 25-59: Low quality (Not recommended)
+* 90-94: High quality
+* 75-84: Medium quality
+* 25-74: Low quality (Not recommended)
+
+***
+See Also:
+* [FracExp](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files) fractal files
+* [FracExpKB](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls#fracexpkb-files) key-bind files
