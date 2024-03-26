@@ -60,8 +60,8 @@ On March 4th 2024, I got ABS-Fractal-Explorer v1.0.2 to compile and run on 32bit
 <br>ABS-Fractal-Explorer v1.0.2 running on 32bit Windows Vista, next to ABS-Fractal-Explorer v1.1.5 running on 64bit Windows 10.
 
 ## Getting rid of globals and macros
-(2024/03/11 - 2024/03/22 (Or whenever v1.1.8 is released))
-One can compare v1.1.7 rev-0 to v1.1.7 rev-6 and not see much difference when running the program, each revision only being a minor change. However, in the source code, many things have been refactored over the revisions to avoid macros, global variables, and several other things. Nearly every file has been touched and reviewed in some part to reduce other bad programming habits from previous commits.
+(2024/03/11 - 2024/03/25)
+One can compare v1.1.7 rev-0 to v1.1.7 rev-10 and not see much difference when running the program; each revision only being a minor change. However, in the source code, many things have been refactored over the revisions to avoid macros, global variables, inserting `patternMemcpy()` into a few places, and several other things. Lots of deprecated old code was updated/replaced/removed. Nearly every file has been touched and reviewed in some part to reduce other bad programming habits from previous commits.
 
 A lot of it was utilizing more C++ features in the code such references, inline functions, and adding more namespaces for enums to reduce magic number constants.
 
