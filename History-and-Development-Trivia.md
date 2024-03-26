@@ -63,7 +63,7 @@ On March 4th 2024, I got ABS-Fractal-Explorer v1.0.2 to compile and run on 32bit
 (2024/03/11 - 2024/03/25)
 One can compare v1.1.7 rev-0 to v1.1.7 rev-10 and not see much difference when running the program; each revision only being a minor change. However, in the source code, many things have been refactored over the revisions to avoid macros, global variables, inserting `patternMemcpy()` into a few places, and several other things. Lots of deprecated old code was updated/replaced/removed. Nearly every file has been touched and reviewed in some part to reduce other bad programming habits from previous commits.
 
-A lot of it was utilizing more C++ features in the code such references, inline functions, and adding more namespaces for enums to reduce magic number constants.
+A lot of it was utilizing more C++ features in the code such references, inline functions, and adding more namespaces for enums to reduce magic number constants. One of the new functions I added was a "proper" hashing function to replace the random and arbitrary operations I did to generate hashes before-hand. The 64bit [fnv1a hash](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function#FNV-1a_hash) is a non cryptographic hash function, but is otherwise pretty fast and simple to implement in the code.
 
 # Miscellaneous
 
