@@ -3,6 +3,7 @@
 * [Fractal Information](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Fractal-Information)
 * [FracExp Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files)
 * [Key-binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
+* [Configuration Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExpConfig-Files)
 * [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
 * [How to Compile](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/How-to-Compile)
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
