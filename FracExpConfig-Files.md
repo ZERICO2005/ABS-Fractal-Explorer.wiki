@@ -179,3 +179,4 @@ With a quality level of 95-100, JPG/JPEG images can take up only 25-60% the size
 See Also:
 * [FracExp](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files) fractal files
 * [FracExpKB](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls#fracexpkb-files) key-bind files
+* [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
