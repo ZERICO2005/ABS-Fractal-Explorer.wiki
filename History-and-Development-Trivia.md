@@ -65,6 +65,15 @@ One can compare v1.1.7 rev-0 to v1.1.7 rev-10 and not see much difference when r
 
 A lot of it was utilizing more C++ features in the code such references, inline functions, and adding more namespaces for enums to reduce magic number constants. One of the new functions I added was a "proper" hashing function to replace the random and arbitrary operations I did to generate hashes before-hand. The 64bit [fnv1a hash](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function#FNV-1a_hash) is a non-cryptographic hash function, but is otherwise pretty fast and simple to implement in the code.
 
+## SIMD Optimization
+(2024/04/17 - 2024/04/18)
+
+After thinking about it for so long, I finally added in SIMD (Single Instruction Multiple Data) Vectorization to speed up and optimize CPU rendering. It was a rather interesting experience writing the SIMD code. Accounting for asynchronous and independent events was a bit tricky since operations are applied to all variables at once. One of these situations was with different values escaping at different iteration counts, where I used masks to keep track of which variables had escaped. One nice optimization was being able to remove the ternaries/branching used to apply fabs() based on the formula, it now could be done by setting a mask beforehand and performing a bitwise AND to perform fabs().  
+
+I started out with the SSE2 instruction set since it is supported by pretty much every CPU released since 2000. The SSE2 instruction set features 128bit registers, which can store 4 32bit floats, or 2 64bit floats. Overall, using SSE2 made 32bit floats about twice as fast, and 64bit floats around 30% faster.
+
+More modern CPU's (From about 2017 onwards) support more advanced SIMD instruction sets, such as AVX512, which uses 512bit registers that can perform operations on 16 32bit floats or 8 64bit floats. 
+
 # Miscellaneous
 
 ## The Complete Keyboard
