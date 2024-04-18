@@ -72,7 +72,7 @@ After thinking about it for so long, I finally added in SIMD (Single Instruction
 
 I started out with the SSE2 instruction set since it is supported by pretty much every CPU released since 2000, and is a system requirement for Windows Vista onwards. The SSE2 instruction set features 128bit registers, which can store 4 32bit floats, or 2 64bit floats. Overall, using SSE2 made 32bit floats about twice as fast, and 64bit floats around 30% faster.
 
-More modern CPU's (From about 2017 onwards) support more advanced SIMD instruction sets, such as AVX512, which uses 512bit registers that can perform operations on 16 32bit floats or 8 64bit floats. According to the March 2024 [Steam Hardware Survey](https://store.steampowered.com/hwsurvey), only about 11.2% of computers support AVX512. From the same survey: 100% of computers support SSE2 and SSE3; 99.6% support SSSE3, SSE4.1, and SSE4.2; 97.1% support AVX; 93.5% support AVX2; and 31.6% support SSE4a.
+More modern CPU's (From about 2017 onwards) support more advanced SIMD instruction sets, such as AVX512, which uses 512bit registers that can perform operations on 16 32bit floats or 8 64bit floats. According to the March 2024 [Steam Hardware Survey](https://store.steampowered.com/hwsurvey), only about 11.2% of computers support AVX512. From the same survey: 100% of computers support SSE2 and SSE3 (Windows 10 requires SSE3); 99.6% support SSSE3, SSE4.1, and SSE4.2; 97.1% support AVX; 93.5% support AVX2; and 31.6% support SSE4a.
 
 # Miscellaneous
 
