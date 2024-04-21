@@ -78,6 +78,8 @@ More modern CPU's (From about 2017 onwards) support more advanced SIMD instructi
 
 I added in AVX rendering, however it did not seem to be that much faster than SSE2. It was around 36% faster for 64bit floats and 34% faster for 32bit floats. It seems like I am leaving a lot of performance on the table, and I would guess that there is still a lot to learn about SIMD instructions and optimization. One thing I do know for certain is that the type punning used to access individual floats `((fp32*)((void*)(&value)))[i]` is rather inefficient. To my understanding, accessing floats in this way moves them out of the SIMD registers, creating slowdowns. If I recall correctly, the x87 math instructions share the same registers with the SIMD instructions, which could potentially cause some values to be reloaded.
 
+It is easy to dismiss what little performance gains we get from SIMD instructions on the CPU when compared to the incredible speeds offered by the GPU. However, while the GPU is the king of 32bit floats, this may not always be true for 64bit floats. Most graphics cards compute 64bit floats at a small fraction of the speed of 32bit floats. Sometimes its 1:4, other times its 1:64. In some cases, the GPU might not even support 64bit floats natively. This speed difference is sometimes enough for the CPU to be faster at computing 64bit floats.
+
 # Miscellaneous
 
 ## The Complete Keyboard
