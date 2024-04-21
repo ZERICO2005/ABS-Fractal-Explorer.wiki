@@ -75,6 +75,7 @@ I started out with the SSE2 instruction set since it is supported by pretty much
 More modern CPU's (From about 2017 onwards) support more advanced SIMD instruction sets, such as AVX512, which uses 512bit registers that can perform operations on 16 32bit floats or 8 64bit floats. According to the March 2024 [Steam Hardware Survey](https://store.steampowered.com/hwsurvey), only about 11.2% of computers support AVX512. From the same survey: 100% of computers support SSE2 and SSE3 (Windows 10 requires SSE3); 99.6% support SSSE3, SSE4.1, and SSE4.2; 97.1% support AVX; 93.5% support AVX2; and 31.6% support SSE4a.
 
 (2024/04/21)
+
 I added in AVX rendering, however it did not seem to be that much faster than SSE2. It was around 36% faster for 64bit floats and 34% faster for 32bit floats. It seems like I am leaving a lot of performance on the table, and I would guess that there is still a lot to learn about SIMD instructions and optimization. One thing I do know for certain is that the type punning used to access individual floats `((fp32*)((void*)(&value)))[i]` is rather inefficient. To my understanding, accessing floats in this way moves them out of the SIMD registers, creating slowdowns. If I recall correctly, the x87 math instructions share the same registers with the SIMD instructions, which could potentially cause some values to be reloaded.
 
 # Miscellaneous
@@ -92,7 +93,9 @@ Awhile ago (2023/08/18), I created a concept for Game Controller key-binds. Alth
 
 <img src="https://github.com/ZERICO2005/ABS-Fractal-Explorer/assets/71151164/a62333e6-2141-4e7e-a647-f5df7659477c" alt="game-controller-keybinds" width=85%>
 
-(2024/01/30) After thinking it over, it would be better if the bumpers and the d-pad were switched. Most controllers have analog L2 and R2 buttons which would be great for zooming in/out. R1 and R2 could be used to adjust iterations, then the d-pad for incrementing the fractal id/family.
+(2024/01/30)
+
+After thinking it over, it would be better if the bumpers and the d-pad were switched. Most controllers have analog L2 and R2 buttons which would be great for zooming in/out. R1 and R2 could be used to adjust iterations, then the d-pad for incrementing the fractal id/family.
 
 ***
 
