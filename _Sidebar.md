@@ -6,4 +6,5 @@
 * [Configuration Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExpConfig-Files)
 * [Settings List](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Settings)
 * [How to Compile](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/How-to-Compile)
+* [History and Development Trivia](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/History-and-Development-Trivia)
 * [Technical Details](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Techincal-Details)
