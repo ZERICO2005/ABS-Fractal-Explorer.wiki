@@ -28,7 +28,7 @@ Mandatory:
 * pacman -S mingw-w64-x86_64-opencv
 * pacman -S mingw-w64-x86_64-opencl-icd
 
-Optional: (Not needed, but can be helpful)
+Optional: (Not needed, but can be helpful if ABS-Fractal-Explorer uses them later on)
 * pacman -S mingw-w64-x86_64-glfw
 * pacman -S mingw-w64-x86_64-glew
 * pacman -S mingw-w64-x86_64-ffmpeg
