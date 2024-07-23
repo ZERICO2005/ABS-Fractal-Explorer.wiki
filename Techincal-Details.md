@@ -4,12 +4,16 @@ Unfortunately, computers do not have infinite precision, and will eventually run
 * Greater precision will allow one to zoom further at the expense of rendering speed.
 * Lower precision will allow one to render faster and with higher quality at the cost of being limited in how far one can zoom in.
 
-ABS Fractal Explorer supports multiple levels of precision from 32bit to 128bit floats. Their approximate maximum zoom is based on the smallest representable number greater than 1.0:
+ABS Fractal Explorer supports multiple levels of precision from 32bit to 128bit floats, including the use of Dekker-Floats to further increase precision. The approximate maximum zoom (where a 32x32 pixel area is still discernible) is based off the number of mantissa bits of each floating point type. `(mantissa_bits * log10(2)) - log10(32 / 2)`
 ```
-fp32:  ~10.0^5.7
-fp64:  ~10.0^14.4
-fp80:  ~10.0^17.7
-fp128: ~10.0^32.5 (Although it is very slow to render with)
+fp32:   ~10.0^5.7
+fp32x2: ~10.0^12.6
+fp64:   ~10.0^14.4
+fp80:   ~10.0^17.8
+fp64x2: ~10.0^30.7
+fp128:  ~10.0^32.5 (Although it is very slow to render with)
+fp80x2: ~10.0^36.7
+fp128x2: ~10.0^66.2 (Even slower than the already slow fp128)
 ```
 The CPU supports all precision levels while the GPU only supports fp32 and fp64.
 
