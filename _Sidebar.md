@@ -1,6 +1,7 @@
 * [Home Page](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki)
 * [Fractal Videos](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Recommended-Videos)
 * [Fractal Information](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Fractal-Information)
+* [Numbers Inside Fractals](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Numbers-Inside-Fractals)
 * [FracExp Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExp-Files)
 * [Key-binds and Controls](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/Key%E2%80%90binds-and-Controls)
 * [Configuration Files](https://github.com/ZERICO2005/ABS-Fractal-Explorer/wiki/FracExpConfig-Files)
