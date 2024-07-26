@@ -7,7 +7,17 @@ Sometimes you may be able to type a decimal approximation into wolfram alpha to 
 
 This Algebraic constant appears in some Quadratic ABS-Fractals as the maximum value that won't escape along the real line. Some fractals have a line of minibrots that converge to this point.
 
-Someone on a forum was able to find the analytical value of this constant. The formula for Fractal ID 63 along the real axis is `f(x) = -|x| * x + c`. They noticed that there appeared to be a 2-cycle inside the fractal around the point `c = ~1.100917`, meaning that they would need to solve for `f(f(x)) = x` ([Iterated Function](https://en.wikipedia.org/wiki/Iterated_function)) which simplified to the following quartic equation `(x^2 - c)^2 + c = x`. The value of `c` is when the quartic polynomial is just at the boundary of having real solutions. Solving for when the cubic discriminant of the function is `0` yields the exact analytical value for `c`.
+Someone on a forum was able to find the analytical value of this constant. The formula for Fractal ID 63 along the real axis is `f(x) = -|x| * x + c`. They noticed that there appeared to be a 2-cycle inside the fractal around the point `c = ~1.100917`, meaning that they would need to solve for `f(f(x)) = x` ([Iterated Function](https://en.wikipedia.org/wiki/Iterated_function)) which simplified to the following quartic equation `(x^2 - c)^2 + c = x`.
+
+The value of `c` is when the quartic polynomial is just at the boundary of having real solutions. Solving for when the cubic discriminant of the function is `0` yields the exact analytical value for `c`. The function can be expanded out to be a depressed quartic* `x^4 - 2cx^2 - x + c^2 + c`, which can then be plugged into the [depressed quartic discriminant](https://en.wikipedia.org/wiki/Discriminant#Degree_4).
+
+*If I had browsed Wikipedia for slightly longer, I probably would've found the cubic discriminant used.
+
+![image](https://github.com/user-attachments/assets/4d135799-298c-402b-b9d9-f0dc1a68ad1c)
+
+With all the terms canceled out, the polynomial can be solved with the quadratic equation.
+
+![image](https://github.com/user-attachments/assets/895e816b-1b6c-46b0-b694-f6ee22ce7e44)
 
 Washing Machine Fractal (ID 63):<br>
 ![Quadractic-ABS-Fractal_id-63](https://github.com/user-attachments/assets/f6863941-79cb-4075-a1f2-7942516afba9)
